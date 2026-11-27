@@ -4,6 +4,7 @@ date: 2026-11-18 18:00:00
 updated: 2026-11-18 18:00:00
 tags: ["C", "Programming Exercise", "Loop", "Branch", "Array", "Matrix", "Sorting"]
 categories: ["Programming", "C"]
+thumbnail: "/post_images/C语言程序设计基础练习/thumbnail.png"
 ---
 
 本文整理两组 C 语言程序设计练习，共 9 道题，覆盖循环、分支、一维数组、二维数组、排序和矩阵操作。
