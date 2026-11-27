@@ -1,6 +1,7 @@
 ---
 title: Strata 与 Project Maya 安装、构建及局域网部署指南
 date: 2026-10-16 00:58:50
+permalink: /2026/10/16/strata-project-maya-lan-deployment/
 tags: ["AI", "Instruction"]
 categories: ["AI", "Instruction", "Learning", "Part-time Study"]
 thumbnail: "/post_images/Strata与ProjectMaya安装构建及局域网部署指南/huggingface_logo.svg"

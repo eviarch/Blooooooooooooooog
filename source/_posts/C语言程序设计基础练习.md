@@ -2,6 +2,7 @@
 title: C 语言程序设计基础练习：循环、分支、数组与矩阵
 date: 2026-11-18 18:00:00
 updated: 2026-11-18 18:00:00
+permalink: /2026/11/18/c-programming-exercises/
 tags: ["C", "Programming Exercise", "Loop", "Branch", "Array", "Matrix", "Sorting"]
 categories: ["Programming", "C"]
 thumbnail: "/post_images/C语言程序设计基础练习/thumbnail.png"

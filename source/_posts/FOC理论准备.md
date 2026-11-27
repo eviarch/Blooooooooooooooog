@@ -1,6 +1,7 @@
 ---
 title: FOC理论准备
 date: 2025-06-26 17:01:54
+permalink: /2025/06/26/foc-theory-preparation/
 tags: ["Hardware", "FOC", "SVPWM", "Motor drive", "PID"]
 categories: ["Hardware", "Motor", "Motor Control"]
 thumbnail: "/post_images/FOC理论准备/PMSM.jpg"

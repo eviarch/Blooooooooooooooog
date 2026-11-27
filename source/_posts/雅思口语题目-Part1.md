@@ -5,7 +5,7 @@ updated: 2026-10-21 14:17:46
 tags: ["Foreign Languages", "English", "Examination Question"]
 categories: ["Foreign Languages", "English"]
 thumbnail: /post_images/雅思口语题目/IELTS.jpg
-permalink: 2026/10/21/雅思口语题目/
+permalink: /2026/10/21/ielts-speaking-part-1/
 ---
 
 {% notel green  info %}

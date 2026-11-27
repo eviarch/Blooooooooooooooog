@@ -2,6 +2,7 @@
 title: DNS记录详解
 date: 2026-10-21 20:09:00
 updated: 2026-10-21 20:09:00
+permalink: /2026/10/21/dns-records-explained/
 tags: ["Network", "DNS", "Cloudflare"]
 categories: ["Network", "DNS"]
 thumbnail: /post_images/DNS记录详解/DNS.jpg
