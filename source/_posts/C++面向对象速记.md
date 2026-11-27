@@ -1,10 +1,11 @@
 ---
-title: C++ 面向对象速记：继承访问权限、虚函数与虚继承
+title: Cpp 面向对象速记：继承访问权限、虚函数与虚继承
 date: 2026-11-18 18:20:00
-updated: 2026-11-18 18:20:00
+updated: 2026-11-27 19:20:01
+permalink: /2026/11/18/cpp-object-oriented-notes/
 tags: ["Cpp", "Object-Oriented", "Inheritance", "Virtual Function"]
 categories: ["Programming", "Cpp"]
-thumbnail: "/post_images/C++面向对象速记/thumbnail.png"
+thumbnail: "/post_images/Cpp面向对象速记/thumbnail.png"
 ---
 
 C++ 中 `virtual` 这个词出现在多个不同语境中：
